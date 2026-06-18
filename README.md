@@ -1,25 +1,58 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=FF4444&center=true&vCenter=true&width=600&lines=⚔️+Arena+Game;React+%2B+TypeScript+%2B+Vite;Built+by+Subhash757" alt="Typing SVG" />
+  <!-- Dynamic Animated Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=⚔️%20Arena%20Game%20⚔️&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Fast.%20Interactive.%20Type-Safe.&descAlignY=55&descAlign=50" width="100%" alt="Header" />
 
-<br/>
+  <!-- Typing SVG -->
+  <a href="https://github.com/Subhash757/arena-game">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=FF4444&center=true&vCenter=true&width=600&lines=⚔️+Welcome+to+Arena+Game;React+%2B+TypeScript+%2B+Vite;Built+by+Subhash757" alt="Typing SVG" />
+  </a>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+  <br/>
 
-<br/>
+  <!-- Dynamic Repository Badges -->
+  <a href="https://github.com/Subhash757/arena-game/stargazers"><img src="https://img.shields.io/github/stars/Subhash757/arena-game?style=for-the-badge&color=FFD700" alt="Stars" /></a>
+  <a href="https://github.com/Subhash757/arena-game/network/members"><img src="https://img.shields.io/github/forks/Subhash757/arena-game?style=for-the-badge&color=00FF00" alt="Forks" /></a>
+  <a href="https://github.com/Subhash757/arena-game/issues"><img src="https://img.shields.io/github/issues/Subhash757/arena-game?style=for-the-badge&color=FF0000" alt="Issues" /></a>
+  
+  <br/><br/>
 
-> ⚔️ A fast, interactive arena-style game built with React, TypeScript, and Vite — featuring HMR and type-safe gameplay logic.
+  <!-- Tech Stack Badges -->
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint" />
+
+  <br/><br/>
+
+  > ⚔️ A fast, interactive arena-style game built with React, TypeScript, and Vite — featuring HMR and type-safe gameplay logic.
 
 </div>
+
+---
+
+<details>
+  <summary>📋 <b>Table of Contents</b> (Click to expand)</summary>
+  <ul>
+    <li><a href="#-about-the-project">About the Project</a></li>
+    <li><a href="#-getting-started">Getting Started</a></li>
+    <li><a href="#-tech-stack">Tech Stack</a></li>
+    <li><a href="#-project-structure">Project Structure</a></li>
+    <li><a href="#-vite-plugins-used">Vite Plugins Used</a></li>
+    <li><a href="#-author">Author</a></li>
+  </ul>
+</details>
 
 ---
 
 ## 🕹️ About the Project
 
 **Arena Game** is a browser-based game built on the React + TypeScript + Vite stack. Designed for speed and responsiveness, it leverages Vite's lightning-fast HMR (Hot Module Replacement) for seamless development and TypeScript for robust, type-safe game logic.
+
+**✨ Key Highlights:**
+- ⚡ **Lightning Fast:** Powered by Vite for instant server start and rapid hot module replacement.
+- 🛡️ **Type-Safe:** Built with TypeScript to catch errors at compile-time and ensure robust logic.
+- 🎮 **Interactive UI:** Smooth, responsive game interface built with modern React paradigms.
 
 ---
 
@@ -69,10 +102,10 @@ npm run preview
 
 | Tech | Purpose |
 |------|---------|
-| ⚛️ React | UI & Component Logic |
-| 🔷 TypeScript | Type-safe Game Logic |
-| ⚡ Vite | Build Tool & HMR |
-| 🔍 ESLint | Code Quality & Linting |
+| ⚛️ **React** | UI & Component Logic |
+| 🔷 **TypeScript** | Type-safe Game Logic |
+| ⚡ **Vite** | Build Tool & HMR |
+| 🔍 **ESLint** | Code Quality & Linting |
 
 ---
 
@@ -98,7 +131,7 @@ arena-game/
 
 This project uses the official Vite React plugin:
 
-- [`@vitejs/plugin-react-swc`](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) — uses [SWC](https://swc.rs/) for faster transforms
+- [`@vitejs/plugin-react-swc`](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) — uses [SWC](https://swc.rs/) for significantly faster transforms compared to Babel.
 
 ---
 
@@ -106,9 +139,18 @@ This project uses the official Vite React plugin:
 
 **Subhash K M**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Subhash757-181717?style=flat-square&logo=github)](https://github.com/Subhash757)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-subhash--k--m-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/subhash-k-m-86527537a)
-[![Instagram](https://img.shields.io/badge/Instagram-___subhash_____18-E4405F?style=flat-square&logo=instagram)](https://instagram.com/___subhash_____18)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Subhash757&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Subhash757&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/Subhash757"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/subhash-k-m-86527537a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/___subhash_____18"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</div>
 
 ---
 
